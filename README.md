@@ -4,6 +4,10 @@
 
 **Alvajarvi Engineering / R&D 2026**
 
+<p align="center">
+  <img src="images/final/20261214_195107.jpg" width="650" alt="MRS-4 Rev. B">
+</p>
+
 ## Project overview
 
 MRS-4 is an Arduino-based reaction game combining embedded
@@ -306,6 +310,32 @@ The project demonstrates the integration of embedded
 software, electronics, mechanical design, additive
 manufacturing and desktop application development
 into a functional standalone system.
+
+## Development gallery
+
+### Electronics
+<img src="images/electronics/image-1797172803643.jpg" width="320">
+
+[View all electronics images](images/electronics/)
+
+### CAD design
+<img src="images/cad/image-1796752675729.jpg" width="320">
+
+[View all CAD images](images/cad/)
+
+### Manufacturing
+<img src="images/manufacturing/image-1796905670454.jpg" width="320">
+
+[View all manufacturing images](images/manufacturing/)
+
+### Assembly
+<img src="images/assembly/image-1797253890189.jpg" width="320">
+
+[View all assembly images](images/assembly/)
+
+### Completed system
+
+[View all final product images](images/final/)
 
 ## Developer
 
