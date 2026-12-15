@@ -352,3 +352,8 @@ in Alvajarvi, Finland.
 Project initiated: November 2026
 
 Last updated: 15 December 2026.
+## Software flowcharts
+
+- [Software flowchart – English](MRS4_FLOWCHART.png)
+- [Ohjelmiston vuokaavio – Suomi](MRS4_VUOKAAVIO_FI.png)
+- [Mermaid source](FLOWCHART.md)
