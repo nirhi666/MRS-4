@@ -28,7 +28,7 @@ was developed during the project.
 |---|---|---|
 | Hardware | Rev. B | Assembled |
 | Arduino firmware | V1.0 | Compilation verified |
-| PC Scoreboard | V1.1 | Previously functionally tested |
+| PC Scoreboard | V1.2 | Functionally tested with firmware V1.0 |
 | Enclosure | Rev. B | Completed |
 | Standalone system | Rev. B | Functionally demonstrated |
 
@@ -172,10 +172,11 @@ OpenSCAD source files, STL manufacturing models and
 PrusaSlicer project files are available in the
 `mechanical/` directory.
 
-## PC Scoreboard V1.1
+## PC Scoreboard V1.2
 
 Optional desktop software developed during the
-project.
+project. V1.2 retains the original industrial-style display and is
+compatible with the published V1.0 firmware.
 
 - Arduino score monitoring
 - Player name registration
@@ -188,8 +189,18 @@ project.
 The scoreboard is not required for standalone
 operation.
 
-Desktop software is available in the `software/`
-directory.
+Additional V1.2 features:
+
+- Firmware-aware score completion, including timeout and maximum score
+- Mode indication and sequence-based speed level
+- Windows launch and EXE build scripts with desktop shortcut creation
+- Nine automated protocol and result persistence tests
+
+[Open PC Scoreboard V1.2 source and installation instructions](software/Scoreboard_V1_2/)
+
+Earlier V1.1 source remains available in `software/` for development history.
+The V1.2 Windows executable is built locally using `TEE_EXE.bat`; build outside
+synchronised folders to avoid file-lock conflicts.
 
 ## Build and installation
 
@@ -253,9 +264,16 @@ Previously verified during development:
 - Leaderboard persistence
 - Application restart and result recovery
 
-Compatibility between PC Scoreboard V1.1 and the
-final firmware release has not been separately
-reverified.
+### PC Scoreboard V1.2 verification (18 December 2026)
+
+- Windows GUI and simulation verified
+- Multiple physical Arduino UNO / firmware V1.0 game tests verified by the developer
+- MODE 1 score updates verified
+- MODE 2 and MODE 3 demonstration output does not enter the game score stream
+- Nine automated protocol and persistence tests passed
+
+No firmware changes were required. Extended reliability testing remains outside
+this verification.
 
 ## Demonstration video
 
@@ -281,6 +299,8 @@ available operating modes.
 - [x] Standalone operation
 - [x] Additional operating modes
 - [x] PC Scoreboard V1.1
+- [x] PC Scoreboard V1.2 integration and functional testing
+- [x] Windows executable build support
 - [x] Persistent TOP 10 leaderboard
 - [x] Parametric CAD design
 - [x] 3D printing
@@ -305,6 +325,8 @@ available operating modes.
 **MRS-4 Rev. B – Functional prototype completed**
 
 **Firmware V1.0 – Source published**
+
+**PC Scoreboard V1.2 – Functionally verified**
 
 The project demonstrates the integration of embedded
 software, electronics, mechanical design, additive
@@ -351,7 +373,7 @@ in Alvajarvi, Finland.
 
 Project initiated: November 2026
 
-Last updated: 15 December 2026.
+Last updated: 18 December 2026.
 ## Software flowcharts
 
 - [Software flowchart – English](MRS4_FLOWCHART.png)

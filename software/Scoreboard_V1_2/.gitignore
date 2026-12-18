@@ -1,0 +1,10 @@
+# Local build and result data
+.build-env/
+.venv/
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec
+MRS4_Scoreboard.json
+MRS4_Scoreboard.tmp
