@@ -284,6 +284,13 @@ this verification.
 The video presents standalone operation and the
 available operating modes.
 
+**MRS-4 Rev. B – PC Scoreboard V1.2 | Live Hardware Test**
+
+[Watch the PC Scoreboard V1.2 hardware test on Panopto](https://oulu.cloud.panopto.eu/Panopto/Pages/Viewer.aspx?id=18075afc-00e5-456b-b6f9-b52400a97ff9)
+
+The demonstration shows the physical Arduino-based system connected to the
+Windows scoreboard during functional testing.
+
 ## Development milestones
 
 - [x] Initial firmware prototype
