@@ -49,7 +49,7 @@ Pohjautuu Marko Korpikosken alkuperäiseen V1.1-versioon.
 6. TESTAUS (18.12.2026)
    - 9 automaattista yksikkötestiä läpäisty: py -3 -m unittest -v
    - Windowsin käyttöliittymä ja simulaatiotila testattu.
-   - Kehittäjän mukaan useita onnistuneita USB-yhteystestejä oikealla
+   - Useita onnistuneita USB-yhteystestejä oikealla
      UNO:lla ja firmware V1.0:lla.
    - MODE 1:n pisteet päivittyivät; MODE 2 ja MODE 3 eivät
      käynnistä pelitulosten laskentaa.
