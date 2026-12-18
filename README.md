@@ -178,6 +178,10 @@ Optional desktop software developed during the
 project. V1.2 retains the original industrial-style display and is
 compatible with the published V1.0 firmware.
 
+![MRS-4 PC Scoreboard V1.2 running in simulation mode](images/software/mrs4_desktop_scoreboard.webp)
+
+*Windows desktop scoreboard in simulation mode (45 simulated points).*
+
 - Arduino score monitoring
 - Player name registration
 - Persistent TOP 10 leaderboard
